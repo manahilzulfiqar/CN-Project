@@ -1,0 +1,4 @@
+$TTL 300
+hosting.lab. IN SOA ns2.hosting.lab. admin.hosting.lab. ( 2026112901 3600 600 86400 60 )
+hosting.lab. IN NS ns2.hosting.lab.
+ns2.hosting.lab. IN A 10.10.3.22

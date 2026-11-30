@@ -1,0 +1,14 @@
+[2026-11-29 03:30:44.580] nsd[71723]: notice: nsd starting (NSD 4.8.0)
+[2026-11-29 03:30:45.956] nsd[71725]: notice: nsd started (NSD 4.8.0), pid 71724
+[2026-11-29 03:35:30.154] nsd[71725]: warning: signal received, shutting down...
+[2026-11-29 03:35:30.892] nsd[71812]: notice: nsd starting (NSD 4.8.0)
+[2026-11-29 03:35:31.683] nsd[71815]: notice: nsd started (NSD 4.8.0), pid 71813
+[2026-11-29 03:42:02.766] nsd[71815]: warning: signal received, shutting down...
+[2026-11-29 03:42:03.567] nsd[71940]: notice: nsd starting (NSD 4.8.0)
+[2026-11-29 03:42:04.950] nsd[71942]: notice: nsd started (NSD 4.8.0), pid 71941
+[2026-11-29 03:47:47.776] nsd[71942]: warning: signal received, shutting down...
+[2026-11-29 03:47:48.600] nsd[72036]: notice: nsd starting (NSD 4.8.0)
+[2026-11-29 03:47:50.577] nsd[72038]: notice: nsd started (NSD 4.8.0), pid 72037
+[2026-11-29 04:38:48.754] nsd[72038]: warning: signal received, shutting down...
+[2026-11-29 04:38:49.509] nsd[74173]: notice: nsd starting (NSD 4.8.0)
+[2026-11-29 04:38:51.139] nsd[74175]: notice: nsd started (NSD 4.8.0), pid 74174

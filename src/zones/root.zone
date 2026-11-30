@@ -1,0 +1,7 @@
+$TTL 300
+. IN SOA ns.root. admin.root. ( 2026112901 3600 600 86400 60 )
+. IN NS ns.root.
+ns.root. IN A 10.10.3.11
+
+lab. IN NS ns.lab.
+ns.lab. IN A 10.10.3.12

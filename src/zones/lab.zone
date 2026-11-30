@@ -1,0 +1,18 @@
+$TTL 300
+lab. IN SOA ns.lab. admin.lab. ( 2026112901 3600 600 86400 60 )
+lab. IN NS ns.lab.
+ns.lab. IN A 10.10.3.12
+
+; Delegations WITH glue (ns1 = 10.10.3.21)
+popular.lab. IN NS ns1.popular.lab.
+ns1.popular.lab. IN A 10.10.3.21
+
+cdn.lab. IN NS ns1.popular.lab.
+big.lab. IN NS ns1.popular.lab.
+
+; Delegation for hosting.lab WITH glue (ns2 = 10.10.3.22)
+hosting.lab. IN NS ns2.hosting.lab.
+ns2.hosting.lab. IN A 10.10.3.22
+
+; GLUELESS delegation: longtail.lab points to ns2.hosting.lab (no A record here!)
+longtail.lab. IN NS ns2.hosting.lab.
